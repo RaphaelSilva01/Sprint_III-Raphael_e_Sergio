@@ -2,7 +2,7 @@ Verifica+
 
 > Trabalho Interdisciplinar II — Engenharia de Computação — Sprint 3
 > Integrantes: Raphael Antônio Silva e Sérgio José Ferreira Leite Filho
-> Aplicação publicada: [URL DO GITHUB PAGES]
+> Aplicação publicada: https://raphaelsilva01.github.io/Sprint_III-Raphael_e_Sergio/
 
 O Verifica+ é um MVP web que ajuda pessoas, principalmente idosos e pessoas com pouca familiaridade tecnológica, a avaliar se uma mensagem, texto ou print pode ser golpe, fake news ou conteúdo gerado por IA.
 O sistema nunca afirma certeza: ele indica o nível de risco (baixo, moderado ou alto), aponta os elementos suspeito, explica em linguagem simples e recomenda o que fazer.
@@ -32,7 +32,7 @@ Como usar e configurar:
 Nenhuma chave de API está escrita no código. Cada usuário informa a própria chave na interface.
 
 1. Gere uma chave gratuita do Gemini em [Google AI Studio](https://aistudio.google.com/apikey).
-2. Abra a aplicação: //github.
+2. Abra a aplicação: https://github.com/RaphaelSilva01/Sprint_III-Raphael_e_Sergio
 3. Cole a chave no campo "Chave da API do Gemini" no topo da página. Ela fica apenas na memória da página e não é salva em nenhum lugar.
 4. Para checar algo suspeito, cole o texto e/ou envie a imagem em Analisar conteúdo e clique em Analisar.
 5. Para usar a voz, clique em Falar ao lado do campo desejado e permita o microfone.
